@@ -1,0 +1,11 @@
+build/
+dist/
+source/
+downloads/
+__pycache__/
+*.pyc
+*.o
+*.elf
+*.tar.zst
+vendor/libretro/
+licensed-games/*/content/

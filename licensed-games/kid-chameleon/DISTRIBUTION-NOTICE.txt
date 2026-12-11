@@ -1,0 +1,16 @@
+Kid Chameleon — Mega Drive / Genesis
+Copyright (c) 1992 SEGA. All original rights retained by the copyright holder.
+
+Distribution basis recorded on 6 December 2026:
+The publisher, mad ninja, reports that Sega granted permission and stated:
+"if its distributed free, they have no concern as its abandonware".
+This is a record of the publisher's statement, not a copy of Sega's letter.
+
+This store package is offered free of charge. Paid distribution is not
+authorised by the permission described to the packager. No open-source or
+public-domain status is claimed for the ROM. The original game and character
+rights remain with Sega. Store cover art is an original AI-generated
+promotional illustration, not an official Sega artwork or gameplay screenshot.
+
+This package runs through the separate Pinstant Mega Drive Engine.
+The engine's AGPL licence does not relicense the game ROM.

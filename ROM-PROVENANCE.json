@@ -1,0 +1,50 @@
+[
+  {
+    "game": "tank-battle",
+    "release": "build-27",
+    "bytes": 131072,
+    "sha256": "0cdb580a87c88e6f81248253f8a2a549d41ded5632344c656b8b5ff8e06caff6",
+    "license": "MIT",
+    "source": "https://github.com/monteslu/retro-homebrew-games/tree/build-27/genesis/tank-battle"
+  },
+  {
+    "game": "battle-4tris",
+    "release": "build-27",
+    "bytes": 131072,
+    "sha256": "4c41fc7e03f393e3844818283082746624b23ddc121c3dd6c4b9f45eb4c6a8b0",
+    "license": "MIT",
+    "source": "https://github.com/monteslu/retro-homebrew-games/tree/build-27/genesis/battle-4tris"
+  },
+  {
+    "game": "pong",
+    "release": "build-27",
+    "bytes": 131072,
+    "sha256": "4f077c764972b23c6f2ea6056ebc3b8bf1da972d95f400259de676f787f1061d",
+    "license": "MIT",
+    "source": "https://github.com/monteslu/retro-homebrew-games/tree/build-27/genesis/pong"
+  },
+  {
+    "game": "snake",
+    "release": "build-27",
+    "bytes": 131072,
+    "sha256": "3169306a1396a0cf6c1f4d08f4ed55caa0e5e70627a6e0be689df027b31a5738",
+    "license": "MIT",
+    "source": "https://github.com/monteslu/retro-homebrew-games/tree/build-27/genesis/snake"
+  },
+  {
+    "game": "space-shooter",
+    "release": "build-27",
+    "bytes": 131072,
+    "sha256": "de2fafcbcb669260ed383e1e8ee48493d5df4ee03b57b01b44cb790fd7339515",
+    "license": "MIT",
+    "source": "https://github.com/monteslu/retro-homebrew-games/tree/build-27/genesis/space-shooter"
+  },
+  {
+    "game": "breakout",
+    "release": "build-27",
+    "bytes": 131072,
+    "sha256": "8263cc413eb701e40fb5286ca18ebe37f2a120fc2c9b16b4795f8866ee5c59eb",
+    "license": "MIT",
+    "source": "https://github.com/monteslu/retro-homebrew-games/tree/build-27/genesis/breakout"
+  }
+]

@@ -1,0 +1,12 @@
+{
+  "checked_on": "2026-12-06",
+  "checked_sources": [
+    "https://manuals.sega.com/megadrivemini/pdf/KID_CHAMELEON.pdf"
+  ],
+  "selection": "Existing game artwork and sourced original wordmark retained unchanged. See WORDMARK-SOURCE.md and DISTRIBUTION-NOTICE.txt. This is a licensed commercial title, not homebrew.",
+  "template": "megadrive",
+  "rom_sha256": {
+    "content/kid-chameleon.md": "bc08b0188fb715ae469806843a8418d4937d2098b66d04227668865b3d4d5baa"
+  },
+  "asset_licenses_separate_from_rom_license": true
+}

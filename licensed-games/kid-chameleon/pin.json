@@ -1,0 +1,63 @@
+{
+  "sdk": "1.0.0",
+  "manifest": {
+    "id": "org.pinstant.megadrive.kid-chameleon",
+    "title": "Kid Chameleon",
+    "version": 3,
+    "version_name": "1.0.2-artwork",
+    "creator": {
+      "id": "madninja",
+      "name": "mad ninja"
+    },
+    "category": "Platformer",
+    "age_rating": {
+      "system": "PEGI",
+      "value": 7
+    },
+    "description": "Kid Chameleon for Mega Drive / Genesis: leap through a virtual arcade world and use transformation helmets to overcome its challenges. Original game copyright 1992 Sega. Distributed free of charge under permission reported by the publisher. Requires the Mega Drive Engine. Controls: arrows or D-pad; Z/X/C map to A/B/C; Enter is Start. The Pinstant engine is experimental and has not been verified on console hardware.",
+    "license": "Proprietary",
+    "links": [
+      {
+        "type": "website",
+        "url": "https://manuals.sega.com/megadrivemini/pdf/KID_CHAMELEON.pdf",
+        "label": "Official Sega manual"
+      }
+    ],
+    "media": {
+      "icon": "media/icon.png",
+      "hero": "media/hero.png",
+      "logo": "media/logo.png",
+      "card": "media/card.png",
+      "cover": "media/cover.png"
+    },
+    "requires": {
+      "format": "megadrive",
+      "format_api": 1
+    },
+    "content": [
+      "content/kid-chameleon.md"
+    ],
+    "tags": [
+      "platformer"
+    ]
+  },
+  "build": {
+    "data": [
+      {
+        "from": "content",
+        "to": "content"
+      },
+      {
+        "from": "artwork",
+        "to": "artwork"
+      },
+      {
+        "from": "../../tools/homebrew_art.py",
+        "to": "artwork/homebrew_art.py"
+      }
+    ],
+    "licenses": [
+      "DISTRIBUTION-NOTICE.txt"
+    ]
+  }
+}

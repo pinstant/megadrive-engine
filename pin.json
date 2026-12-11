@@ -1,0 +1,126 @@
+{
+  "sdk": "1.0.0",
+  "manifest": {
+    "id": "org.pinstant.engine.megadrive",
+    "title": "Mega Drive Engine",
+    "version": 4,
+    "version_name": "0.1.3",
+    "creator": {
+      "id": "madninja",
+      "name": "mad ninja"
+    },
+    "category": "Engines",
+    "age_rating": {
+      "system": "PEGI",
+      "value": 3
+    },
+    "description": "Mega Drive / Genesis cartridge emulator powered by ClownMDEmu. Experimental Pinstant port; hardware performance has not been verified. Supports raw cartridges up to 4 MiB, two six-button controllers, FM/PSG audio, battery saves and four save-state slots. No Sega CD, 32X, compressed or interleaved ROMs. Keyboard: arrows, Z/X/C, A/S/D, Enter. Home opens the system menu.",
+    "license": "AGPL-3.0-or-later",
+    "links": [
+      {
+        "type": "source",
+        "url": "https://pinstant.ezmuze.co.uk/files/packages/org.pinstant.engine.megadrive/org.pinstant.engine.megadrive-4.tar.zst",
+        "label": "Complete source included in source/engine-source.zip inside this package"
+      },
+      {
+        "type": "website",
+        "url": "https://github.com/Clownacy/clownmdemu-core",
+        "label": "ClownMDEmu upstream"
+      }
+    ],
+    "media": {
+      "icon": "media/icon.png",
+      "hero": "media/hero.png",
+      "logo": "media/logo.png",
+      "card": "media/card.png",
+      "cover": "media/cover.png"
+    },
+    "type": "engine",
+    "provides": [
+      {
+        "format": "megadrive",
+        "name": "Mega Drive / Genesis",
+        "kind": "system",
+        "extensions": [
+          ".bin",
+          ".md",
+          ".gen"
+        ],
+        "format_api": 1,
+        "system": {
+          "name": "Mega Drive / Genesis",
+          "maker": "Sega",
+          "year": 1988,
+          "generation": 4,
+          "description": "Sega introduced the 16-bit Mega Drive in Japan in 1988 and released it as the Genesis in North America in 1989. It combines a Motorola 68000 processor, a Z80 sound processor, FM and PSG audio, and a tile-and-sprite video processor. Independent developers continue to create new cartridge games for it.",
+          "media": {
+            "icon": "media/systems/megadrive/icon.png",
+            "hero": "media/systems/megadrive/hero.png",
+            "logo": "media/systems/megadrive/logo.png",
+            "card": "media/systems/megadrive/card.png"
+          }
+        }
+      }
+    ]
+  },
+  "build": {
+    "sources": [
+      "src/emulator.c",
+      "src/main.c",
+      "vendor/clownmdemu/source/bus-common.c",
+      "vendor/clownmdemu/source/bus-main-m68k.c",
+      "vendor/clownmdemu/source/bus-sub-m68k.c",
+      "vendor/clownmdemu/source/bus-z80.c",
+      "vendor/clownmdemu/source/cdc.c",
+      "vendor/clownmdemu/source/cdda.c",
+      "vendor/clownmdemu/source/clownmdemu.c",
+      "vendor/clownmdemu/source/controller-manager.c",
+      "vendor/clownmdemu/source/controller-multitap-ea.c",
+      "vendor/clownmdemu/source/controller-multitap-sega.c",
+      "vendor/clownmdemu/source/controller.c",
+      "vendor/clownmdemu/source/fm-channel.c",
+      "vendor/clownmdemu/source/fm-lfo.c",
+      "vendor/clownmdemu/source/fm-operator.c",
+      "vendor/clownmdemu/source/fm-phase.c",
+      "vendor/clownmdemu/source/fm.c",
+      "vendor/clownmdemu/source/io-port.c",
+      "vendor/clownmdemu/source/log.c",
+      "vendor/clownmdemu/source/low-pass-filter.c",
+      "vendor/clownmdemu/source/pcm.c",
+      "vendor/clownmdemu/source/psg.c",
+      "vendor/clownmdemu/source/sync.c",
+      "vendor/clownmdemu/source/vdp.c",
+      "vendor/clownmdemu/libraries/clown68000/source/common/opcode.c",
+      "vendor/clownmdemu/libraries/clown68000/source/interpreter/clown68000.c",
+      "vendor/clownmdemu/libraries/clownz80/source/common.c",
+      "vendor/clownmdemu/libraries/clownz80/source/interpreter.c"
+    ],
+    "include": [
+      "src",
+      "vendor/clownmdemu/source"
+    ],
+    "defines": [
+      "CC_USE_C99_INTEGERS"
+    ],
+    "cflags": [
+      "-Wall",
+      "-O2",
+      "-include",
+      "src/inttypes_compat.h"
+    ],
+    "stack_size": 2097152,
+    "libs": [],
+    "data": [
+      {
+        "from": "source/engine-source.zip",
+        "to": "source/engine-source.zip"
+      }
+    ],
+    "licenses": [
+      "LICENSE",
+      "licenses/clown68000.txt",
+      "licenses/clownz80.txt",
+      "licenses/clowncommon.txt"
+    ]
+  }
+}

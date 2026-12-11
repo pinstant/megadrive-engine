@@ -1,0 +1,191 @@
+{
+  "store": "https://pinstant.ezmuze.co.uk",
+  "channel": "release",
+  "status": "pending_approval",
+  "releases": [
+    {
+      "id": "org.pinstant.megadrive.battle-4tris",
+      "version": 3,
+      "version_name": "0.1.2-artwork",
+      "full": {
+        "url": "/files/packages/org.pinstant.megadrive.battle-4tris/org.pinstant.megadrive.battle-4tris-3.tar.zst",
+        "size": 6401406,
+        "sha256": "4bbec5138c6810886c85eff992348bacc7f04cb0b3c9a634801ce3e9fc9afb43"
+      },
+      "delta": {
+        "from": 2,
+        "to": 3,
+        "url": "/files/deltas/org.pinstant.megadrive.battle-4tris/org.pinstant.megadrive.battle-4tris-2-3.delta.tar.zst",
+        "size": 6436406,
+        "sha256": "3d7081bd618bcf8bff791e18520a8aa8e6ec2e94d79fa57e3809ff9558f36c1d",
+        "window_log": 21,
+        "verified": true
+      },
+      "type": "game",
+      "permissions": [],
+      "channel": "release",
+      "status": "pending_approval",
+      "warnings": [
+        "this package is a shell and/or requests privileged permissions []: it is held for admin approval and is not visible or downloadable until then"
+      ]
+    },
+    {
+      "id": "org.pinstant.megadrive.breakout",
+      "version": 3,
+      "version_name": "0.1.2-artwork",
+      "full": {
+        "url": "/files/packages/org.pinstant.megadrive.breakout/org.pinstant.megadrive.breakout-3.tar.zst",
+        "size": 6480848,
+        "sha256": "96beba4eef77109333b7d23988eaf37aade7f60e18278ce10e54288ad73930fb"
+      },
+      "delta": {
+        "from": 2,
+        "to": 3,
+        "url": "/files/deltas/org.pinstant.megadrive.breakout/org.pinstant.megadrive.breakout-2-3.delta.tar.zst",
+        "size": 6515372,
+        "sha256": "46693dd3adc210f420203022336927cc65f8e6677af987aa13a921a0a74c481c",
+        "window_log": 21,
+        "verified": true
+      },
+      "type": "game",
+      "permissions": [],
+      "channel": "release",
+      "status": "pending_approval",
+      "warnings": [
+        "this package is a shell and/or requests privileged permissions []: it is held for admin approval and is not visible or downloadable until then"
+      ]
+    },
+    {
+      "id": "org.pinstant.megadrive.pong",
+      "version": 3,
+      "version_name": "0.1.2-artwork",
+      "full": {
+        "url": "/files/packages/org.pinstant.megadrive.pong/org.pinstant.megadrive.pong-3.tar.zst",
+        "size": 6384692,
+        "sha256": "05bb7e8c181410fb996f7b5e05e22bd47abe584adb21120d78863dea871d97a7"
+      },
+      "delta": {
+        "from": 2,
+        "to": 3,
+        "url": "/files/deltas/org.pinstant.megadrive.pong/org.pinstant.megadrive.pong-2-3.delta.tar.zst",
+        "size": 6461861,
+        "sha256": "3f86e343b03c341828a65d840b6f2d69edadbbc2239248278ddb41187062f6a2",
+        "window_log": 21,
+        "verified": true
+      },
+      "type": "game",
+      "permissions": [],
+      "channel": "release",
+      "status": "pending_approval",
+      "warnings": [
+        "this package is a shell and/or requests privileged permissions []: it is held for admin approval and is not visible or downloadable until then"
+      ]
+    },
+    {
+      "id": "org.pinstant.megadrive.snake",
+      "version": 3,
+      "version_name": "0.1.2-artwork",
+      "full": {
+        "url": "/files/packages/org.pinstant.megadrive.snake/org.pinstant.megadrive.snake-3.tar.zst",
+        "size": 6574355,
+        "sha256": "b3bd1557e70a52e4123d2c323a0be0cd9cfd17395504aafff5053ec548b64317"
+      },
+      "delta": {
+        "from": 2,
+        "to": 3,
+        "url": "/files/deltas/org.pinstant.megadrive.snake/org.pinstant.megadrive.snake-2-3.delta.tar.zst",
+        "size": 6611034,
+        "sha256": "e49ec7a3e55661e68c156cfb7d946666167d12715099212363deb5d152abf9bb",
+        "window_log": 21,
+        "verified": true
+      },
+      "type": "game",
+      "permissions": [],
+      "channel": "release",
+      "status": "pending_approval",
+      "warnings": [
+        "this package is a shell and/or requests privileged permissions []: it is held for admin approval and is not visible or downloadable until then"
+      ]
+    },
+    {
+      "id": "org.pinstant.megadrive.space-shooter",
+      "version": 3,
+      "version_name": "0.1.2-artwork",
+      "full": {
+        "url": "/files/packages/org.pinstant.megadrive.space-shooter/org.pinstant.megadrive.space-shooter-3.tar.zst",
+        "size": 6524840,
+        "sha256": "b8c2188e3296d4c4d02a22673ec820103983567fa2129c4783c3aac74159d4fa"
+      },
+      "delta": {
+        "from": 2,
+        "to": 3,
+        "url": "/files/deltas/org.pinstant.megadrive.space-shooter/org.pinstant.megadrive.space-shooter-2-3.delta.tar.zst",
+        "size": 6573605,
+        "sha256": "b6d5e5454cc59a542af6b4660d468652b4e4fcd1ec938870933014723653b662",
+        "window_log": 21,
+        "verified": true
+      },
+      "type": "game",
+      "permissions": [],
+      "channel": "release",
+      "status": "pending_approval",
+      "warnings": [
+        "this package is a shell and/or requests privileged permissions []: it is held for admin approval and is not visible or downloadable until then"
+      ]
+    },
+    {
+      "id": "org.pinstant.megadrive.tank-battle",
+      "version": 3,
+      "version_name": "0.1.2-artwork",
+      "full": {
+        "url": "/files/packages/org.pinstant.megadrive.tank-battle/org.pinstant.megadrive.tank-battle-3.tar.zst",
+        "size": 6783758,
+        "sha256": "0c64b5a4e49305b058ee2c68c33b4869cdf1bfbaa23db71305fa97929c7a5c96"
+      },
+      "delta": {
+        "from": 2,
+        "to": 3,
+        "url": "/files/deltas/org.pinstant.megadrive.tank-battle/org.pinstant.megadrive.tank-battle-2-3.delta.tar.zst",
+        "size": 6814832,
+        "sha256": "6efc2eceb9785f559c5f0ff607bb2ed036e674e2248cfab520a3e842ddbcaf28",
+        "window_log": 21,
+        "verified": true
+      },
+      "type": "game",
+      "permissions": [],
+      "channel": "release",
+      "status": "pending_approval",
+      "warnings": [
+        "logo has 0,0,0,9 px of empty border; trim it to its edges",
+        "this package is a shell and/or requests privileged permissions []: it is held for admin approval and is not visible or downloadable until then"
+      ]
+    },
+    {
+      "id": "org.pinstant.megadrive.kid-chameleon",
+      "version": 3,
+      "version_name": "1.0.2-artwork",
+      "full": {
+        "url": "/files/packages/org.pinstant.megadrive.kid-chameleon/org.pinstant.megadrive.kid-chameleon-3.tar.zst",
+        "size": 7837491,
+        "sha256": "e0897f4170255042fb63f346cc0f7005f0caadb57d7ce50106d4ba0f5699ad65"
+      },
+      "delta": {
+        "from": 2,
+        "to": 3,
+        "url": "/files/deltas/org.pinstant.megadrive.kid-chameleon/org.pinstant.megadrive.kid-chameleon-2-3.delta.tar.zst",
+        "size": 7162064,
+        "sha256": "13def965acf9f2c762cae1f2d0b6178476643e66a66fd4ac687454666c383d41",
+        "window_log": 21,
+        "verified": true
+      },
+      "type": "game",
+      "permissions": [],
+      "channel": "release",
+      "status": "pending_approval",
+      "warnings": [
+        "this package is a shell and/or requests privileged permissions []: it is held for admin approval and is not visible or downloadable until then"
+      ]
+    }
+  ],
+  "verification": "ROM payloads, original source archives and licence notices match the previous public releases byte-for-byte. All package checks passed. Generated prompts and source provenance are included in each package artwork folder."
+}

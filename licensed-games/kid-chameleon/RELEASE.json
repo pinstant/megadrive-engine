@@ -1,0 +1,10 @@
+{
+  "id": "org.pinstant.megadrive.kid-chameleon",
+  "version": 2,
+  "package_sha256": "029bb0e410b57480fd8251bf3e55f8ee325350f8d04a158e35fa84dcd8937697",
+  "rom_sha256": "bc08b0188fb715ae469806843a8418d4937d2098b66d04227668865b3d4d5baa",
+  "status": "published",
+  "url": "http://store.local:8095/game/org.pinstant.megadrive.kid-chameleon",
+  "license_note": "Copyright 1992 Sega. Free distribution only, under permission reported by the publisher. Proprietary game; no open-source or public-domain status claimed. See the packaged DISTRIBUTION-NOTICE.txt.",
+  "wordmark_source": "https://images.launchbox-app.com/df35a257-2314-40ed-b0b9-5d689c5c9be4.png"
+}

@@ -1,0 +1,11 @@
+{
+  "system": "megadrive",
+  "author": "Sega",
+  "art": "artwork/key-art.png",
+  "wordmark": "artwork/wordmark.png",
+  "center": [
+    0.5,
+    0.5
+  ],
+  "label": "LICENSED GAME"
+}

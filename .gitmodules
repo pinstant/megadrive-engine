@@ -1,0 +1,3 @@
+[submodule "vendor/clownmdemu"]
+	path = vendor/clownmdemu
+	url = https://github.com/Clownacy/clownmdemu-core.git
